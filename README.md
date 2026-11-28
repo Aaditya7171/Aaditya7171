@@ -121,11 +121,3 @@ Stack of choice: Node.js, TypeScript, PostgreSQL, Payload CMS. Left with a much 
 </div>
 
 <hr>
-
-<h2>📊 GitHub Stats</h2>
-
-<p align="center">
-    <img src="https://github-stats-extended.vercel.app/api?username=aaditya7171&show_icons=true&theme=midnight-purple" />
-  <br/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aaditya7171&layout=compact&theme=midnight-purple" />
-</p>
