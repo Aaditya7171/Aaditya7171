@@ -17,7 +17,7 @@ I’m working on [FootageFlow](https://github.com/Aaditya7171/FootageFlow) and l
 
 <p align="center">
   <a href="https://github.com/Aaditya7171/FootageFlow"><img width="32%" src="./assets/footageflow.svg" alt="FootageFlow repository"></a>
-  <a href="https://github.com/Aaditya7171/llm_gateway"><img width="32%" src="./assets/gateway.svg" alt="LLM Gateway repository"></a>
+  <a href="https://github.com/Aaditya7171/llm-gateway"><img width="32%" src="./assets/gateway.svg" alt="LLM Gateway repository"></a>
   <a href="https://github.com/Aaditya7171/sneakdrop-assignment"><img width="32%" src="./assets/sneakers.svg" alt="SneakerDrop repository"></a>
 </p>
 
