@@ -1,4 +1,4 @@
-<a href="https://voidaditya.in/"><img src="./assets/aditya.svg" width="100%" alt="Hi, I’m Aditya Tomar, a backend developer. Visit my portfolio."></a>
+<a href="https://voidaditya.in/"><img src="./assets/final-aditya.svg" width="100%" alt="Hi, I’m Aditya Tomar, a backend developer. Visit my portfolio."></a>
 
 <p align="center">
   <strong>Open to full-time backend roles</strong>
