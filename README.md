@@ -1,123 +1,101 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2e003e,100:5a189a&text=Aditya%20Tomar&fontColor=ffffff&fontAlign=50&fontAlignY=35&fontSize=45&font=Courier&animation=fadeIn&desc=%20Backend%20Developer&descAlign=50&descAlignY=65&descColor=ffffff&descSize=15" alt="Aditya Tomar">
+<a href="https://voidaditya.in/"><img src="./assets/aditya.svg" width="100%" alt="Hi, I’m Aditya Tomar, a backend developer. Visit my portfolio."></a>
 
-<div align="center">
-    <a href="https://voidaditya.in" target="_blank">
-        <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=react&logoColor=purple"
-            alt="Portfolio">
-    </a>
-    <a href="https://www.linkedin.com/in/aaditya7171" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-            alt="LinkedIn">
-    </a>
-    <a href="https://leetcode.com/u/Aditya1919" target="_blank">
-        <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-            alt="LeetCode">
-    </a>
-    <a href="https://codolio.com/profile/Aaditya1919" target="_blank">
-        <img src="https://img.shields.io/badge/Codolio-1E90FF?style=for-the-badge&logo=codeforces&logoColor=white"
-            alt="Codolio">
-    </a>
-</div>
+<p align="center">
+  <strong>Open to full-time backend roles</strong>
+</p>
 
-<hr>
+<p align="center">
+  <a href="https://voidaditya.in/"><img src="./assets/portfolio-link.svg" width="128" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/aaditya7171/"><img src="./assets/linkedin-link.svg" width="128" alt="LinkedIn"></a>
+</p>
 
-<h2>💼 Experience</h2>
+I build backends with **Node.js, Express, TypeScript and PostgreSQL**. My favorite bugs tend to start with a question like “What if Stripe sends that payment event twice?”
 
-**Backend Dev Intern @ Integra Magna** (Mar 2026 to Sep 2026)
+I’m working on [FootageFlow](https://github.com/Aaditya7171/FootageFlow) and learning AWS with EC2 and RDS. Up next is a playground for my LLM Gateway.
 
-Six months, real users, real bugs. Built role based access for a multi user product, handled auth the right way, and shipped async pipelines running quietly in the background to power some AI features.
+## Inside three of my projects
 
-Stack of choice: Node.js, TypeScript, PostgreSQL, Payload CMS. Left with a much better instinct for what actually breaks in production.
+<p align="center">
+  <a href="https://github.com/Aaditya7171/FootageFlow"><img width="32%" src="./assets/footageflow.svg" alt="FootageFlow repository"></a>
+  <a href="https://github.com/Aaditya7171/llm_gateway"><img width="32%" src="./assets/gateway.svg" alt="LLM Gateway repository"></a>
+  <a href="https://github.com/Aaditya7171/sneakdrop-assignment"><img width="32%" src="./assets/sneakers.svg" alt="SneakerDrop repository"></a>
+</p>
 
-<hr>
+<details>
+<summary><strong>FootageFlow</strong> · How do you find a line in hours of footage?</summary>
 
-<h2>🛠️ Tech Stack</h2>
+I remember what someone said in a video long after I’ve forgotten where they said it. So I built a way to search the transcript and jump back to the clip.
 
-<h3>Programming Languages</h3>
-<div style="display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto;">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"
-        alt="JavaScript">
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"
-        alt="TypeScript">
-    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white" alt="C++">
-</div>
+Whisper gives me a start and end time for each segment. I split that time evenly between words, which works until someone pauses mid-sentence. That’s why I’d start playback at the beginning of the matching segment in the next version.
 
-<h3>Frontend Development</h3>
-<div style="display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto;">
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
-    <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap">
-    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white"
-        alt="Tailwind">
-    <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React">
-    <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white" alt="Vue.js">
-    <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white" alt="jQuery">
-    <img src="https://img.shields.io/badge/EJS-8A2BE2?style=flat&logo=ejs&logoColor=white" alt="EJS">
-</div>
+[See the timestamp calculation](https://github.com/Aaditya7171/FootageFlow/blob/master/backend/services/groqWhisperService.js#L120-L145) · [Try FootageFlow](https://footage-flow-zeta.vercel.app/login) (sign-in required)
 
-<h3>Backend Development</h3>
-<div style="display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto;">
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
-    <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" alt="Express.js">
-    <img src="https://img.shields.io/badge/REST_APIs-000000?style=flat&logo=rest&logoColor=white" alt="REST APIs">
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white"
-        alt="PostgreSQL">
-    <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis">
-    <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" alt="Firebase">
-    <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma">
-</div>
+</details>
 
-<h3>Authentication & Security</h3>
-<div style="display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto;">
-    <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=json-web-tokens&logoColor=white" alt="JWT">
-    <img src="https://img.shields.io/badge/Google_Auth-4285F4?style=flat&logo=google&logoColor=white" alt="Google Auth">
-    <img src="https://img.shields.io/badge/bcrypt-00599C?style=flat&logo=security&logoColor=white" alt="bcrypt">
-    <img src="https://img.shields.io/badge/HTTP--only_Cookies-000000?style=flat&logo=cookiecutter&logoColor=white"
-        alt="HTTP-only Cookies">
-    <img src="https://img.shields.io/badge/CORS-000000?style=flat&logo=security&logoColor=white" alt="CORS">
-</div>
+<details>
+<summary><strong>LLM Gateway</strong> · Two requests arrive with one call left. Who gets it?</summary>
 
-<h3>Deployment & Tools</h3>
-<div style="display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto;">
-    <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" alt="Netlify">
-    <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel">
-    <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white" alt="Render">
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-    <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman">
-    <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white" alt="Bash">
-    <img src="https://img.shields.io/badge/Railway-0A0A0A?style=flat&logo=railway&logoColor=white" alt="Railway">
-    <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite">
-    <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white"
-        alt="Cloudinary">
-</div>
+Both models share a quota. If each request reads the balance before either writes to it, both could see one call left. I put the check and the reservation in the same PostgreSQL update.
 
-<h3>Libraries & Frameworks</h3>
-<div style="display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto;">
-    <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socket.io&logoColor=white" alt="Socket.IO">
-    <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat&logo=react-query&logoColor=white"
-        alt="React Query">
-    <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white"
-        alt="Framer Motion">
-    <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=flat&logo=shadcn-ui&logoColor=white" alt="Shadcn UI">
-    <img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white" alt="Three.js">
-    <img src="https://img.shields.io/badge/Recharts-00BFFF?style=flat&logo=recharts&logoColor=white" alt="Recharts">
-    <img src="https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white" alt="Leaflet">
-</div>
+```sql
+UPDATE gateway_keys
+SET used_requests = used_requests + 1
+WHERE id = $1 AND active AND used_requests < request_limit
+RETURNING id
+```
 
-<hr>
-<h2>🚀 Recent Projects</h2>
-<div style="display: flex; gap: 20px; flex-wrap: wrap;">
-  <a href="https://filmfusion-live.netlify.app/" target="_blank">
-    <img src="assets/FilmFusionSS.png" alt="FilmFusion" width="250">
-  </a> &nbsp;&nbsp;&nbsp;
-  <a href="https://livetaskio.netlify.app/" target="_blank">
-    <img src="assets/Taskio-image.png" alt="Taskio" width="250">
-  </a> &nbsp;&nbsp;&nbsp;
-    <a href="https://footage-flow-zeta.vercel.app/login" target="_blank">
-    <img src="assets/footageflow.png" alt="FootageFlow" width="250">
-  </a>
-</div>
+Only the request that gets a row back can reach the model. I count timeouts too, because the provider may already have started work.
 
-<hr>
+[Read the full query](https://github.com/Aaditya7171/llm_gateway/blob/main/budget.js#L1-L17) · [See the quota tests](https://github.com/Aaditya7171/llm_gateway/blob/main/test/budget.test.js)
+
+</details>
+
+<details>
+<summary><strong>SneakerDrop</strong> · What happens when the five-minute hold expires?</summary>
+
+I borrowed the idea from booking movie seats. When two buyers want the last pair, the checkout route locks the inventory row, checks stock and creates a hold in one transaction. The second buyer can join the waitlist.
+
+When time runs out, a background job offers the pair to the next eligible buyer. If the queue is empty, it puts the pair back in stock.
+
+[Follow the checkout transaction](https://github.com/Aaditya7171/sneakdrop-assignment/blob/main/backend/src/routes/shop.ts#L13-L73) · [Try SneakerDrop](https://sneakdrop-hq.vercel.app/) (sign-in required)
+
+</details>
+
+## At Integra Magna
+
+**Backend Developer Intern** · March – September 2026
+
+> A customer pays at 9 AM for a 10 AM pickup. When should the barista start making the coffee?
+
+That question shaped my work on [Surge Coffee](https://surgecoffee.ae/). I worked on pickup slots, Stripe payments and a live order board. We used Socket.IO to show staff which orders needed attention now and which were scheduled for later.
+
+I also helped move [White Mantis](http://whitemantis.ae/) from Vercel to Coolify and managed backend deployments on a VPS with Docker.
+
+<details>
+<summary><strong>Three tools I built for the team</strong></summary>
+
+- **WorkPDF** - I added magic-link sign-in and permissions based on each person’s role.
+- **Meeting Recorder** - I built a browser recorder that emailed minutes and saved recordings to the team’s network storage.
+- **Notion Call Notes** - I automated call summaries so the team could find past decisions in Notion.
+
+</details>
+
+## Tools I reach for
+
+<p>
+  <img src="./assets/backend.svg" width="295" alt="TypeScript, Node.js, PostgreSQL and Prisma">
+  <img src="./assets/tooling.svg" width="370" alt="Docker, React, Git, C++ and AWS">
+</p>
+
+I practice algorithms in C++ on [LeetCode](https://leetcode.com/u/aditya1919/), [GeeksforGeeks](https://www.geeksforgeeks.org/profile/risingadasnb) and [HackerRank](https://www.hackerrank.com/profile/risingaditya91).
+
+---
+
+<p>Pet Miso, my code reviewer</p>
+
+<p align="center">
+  <img src="./assets/miso.svg" width="136" alt="Miso closes her eyes and leans in for a pet as hearts float up."><br>
+  <em>“Approved. Please merge and refill my bowl.”</em><br><br>
+  <a href="https://voidaditya.in/">Find Miso on my portfolio →</a>
+</p>
+
